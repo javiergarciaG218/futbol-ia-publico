@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\jgarc\futbol_analisis\build\windows\x64\CMakeFiles\6b9d5f47b6391b7f253a157874536a11\flutter_windows.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\jgarc\futbol_analisis\build\windows\x64\CMakeFiles\9a6c276548f258bba6813d4708870fe3\flutter_assemble.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\jgarc\futbol_analisis\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\jgarc\futbol_analisis\build\windows\x64\flutter\CMakeFiles\flutter_assemble" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E14F75B7-39D2-3290-9CBB-0ACA565889B5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

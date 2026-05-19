@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\jgarc\futbol_analisis\build\windows\x64\CMakeFiles\6b2ad7ab3f57c2fb4ec117bd20acafa6\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E14F75B7-39D2-3290-9CBB-0ACA565889B5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
